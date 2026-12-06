@@ -471,3 +471,108 @@ footer {
     color: #cccccc;
     font-size: 13px;
 }
+
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero figure {
+        width: 100%;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .study-section {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 45px 5%;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+
+    .hero img {
+        height: 250px;
+    }
+
+    .resources,
+    .featured,
+    .tutorials,
+    .study-section {
+        padding: 50px 5%;
+    }
+
+    .section-title h2,
+    .study-tips h2 {
+        font-size: 28px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .media-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        padding: 50px 5%;
+    }
+
+    .about h2 {
+        font-size: 28px;
+    }
+
+    footer {
+        padding: 40px 5% 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+}
