@@ -1,29 +1,35 @@
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    margin: 0;
-    background: #e6e6e6;
-    color: #222;
-    font-family: sans-serif;
+    font-family: Arial, sans-serif;
+    background-color: #e6e6e6;
+    color: #222222;
     line-height: 1.6;
 
 }
 
-img, video, audio {
-    max-width: 100%;
+ul {
+    list-style: none;
+}
+
+img {
     width: 100%;
 }
 
 a {
-    color: #222;
+     text-decoration: none;
+    color: inherit;
 
 }
 
-section{
-    margin-bottom: 60px;
-}
 
 .header{
     display: flex;
