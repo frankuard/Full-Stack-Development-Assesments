@@ -32,46 +32,62 @@ a {
 
 
 .header{
+     background-color: #d4d4d4;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding: 16px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 16px 30px ;
-    background: #d4d4dd;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
-.brand{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    font-weight: bold;
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    color: #222222;
+    font-size: 28px;
 }
 
 .logo{
-    width: 55px;
-    height: 55px;
+     display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
-.menu {
-    text-decoration: none;
-    color: #777;
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    color: #222222;
+    font-size: 28px;
+}
+
+.logo span,
+footer span {
+    color: #888888;
+}
+
+nav ul {
+    display: flex;
     gap: 8px;
 }
 
-.menu a {
+nav a {
     padding: 8px 18px;
     border-radius: 20px;
-    text-decoration: none;
     font-weight: 600;
-    color: #444;
+    color: #444444;
 }
 
-.menu a:hover{
-    background: #222;
-    color: #fff;
+nav a:hover {
+    background-color: #222222;
+    color: white;
 }
 
 
