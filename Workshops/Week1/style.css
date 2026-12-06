@@ -4,7 +4,7 @@
 
 body {
     margin: 0;
-    background: #fafafa;
+    background: #e6e6e6;
     color: #222;
     font-family: sans-serif;
     line-height: 1.6;
@@ -32,7 +32,8 @@ section{
     flex-wrap: wrap;
     gap: 20px;
     padding: 16px 30px ;
-    border-bottom: 1px solid #e5e5e5;
+    background: #d4d4dd;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
 .brand{
@@ -51,11 +52,22 @@ section{
 .menu {
     text-decoration: none;
     color: #777;
+    gap: 8px;
+}
+
+.menu a {
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #444;
 }
 
 .menu a:hover{
-    color: #222;
+    background: #222;
+    color: #fff;
 }
+
 
 .page{
  display: grid;
@@ -65,8 +77,6 @@ section{
  margin: 0 auto;
  padding: 40px 30px;
 }
-
-
 
 .hero h1{
     margin: 0;
@@ -126,9 +136,24 @@ figcaption{
 
 .sidebar{
     align-items: start;
-    padding-left: 20px;
-    border-left: 1px solid #e5e5e5;
+    padding: 24px;
+    background: #f2f2f2;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 
+}
+
+.sidebar h2 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #777;
+}
+
+.sidebar ul {
+    margin: 0 0 24px;
+    padding-left: 18px;
 }
 
 .footer{
