@@ -172,6 +172,45 @@ figcaption {
     color: #666666;
 }
 
+
+.resources {
+    padding: 70px 8%;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background-color: #f2f2f2;
+    padding: 25px;
+    border: 1px solid #d0d0d0;
+    border-radius: 12px;
+}
+
+.category-card h3 {
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.category-card p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.category-card a {
+    color: #444444;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.category-card:hover {
+    background-color: #dcdcdc;
+}
+
 .footer{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
