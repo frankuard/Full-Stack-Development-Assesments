@@ -268,47 +268,38 @@ figcaption {
     background-color: #e6e6e6;
 }
 
-.footer{
+.tutorials {
+    padding: 70px 8%;
+    background-color: #dcdcdc;
+}
+
+.media-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 20px;
-    padding: 30px;
-    border-top: 1px solid #e5e5e5;
-    color: #777;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
 }
 
-@media (max-width: 900px) {
-    .page{
-        grid-template-columns: 1fr;
-    }
-
-    .sidebar{
-        padding-left: 0;
-        border-left: none;
-    }
+.media-card {
+    background-color: #f2f2f2;
+    padding: 25px;
+    border-radius: 12px;
 }
 
-@media (max-width: 600px) {
-    .header{
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .hero h1{
-        font-size: 56px;
-    }
-
-    .cards{
-        grid-template-columns: 1fr;
-    }
-
-    .wide{
-        grid-column: span 1;
-    }
-
-    .footer{
-        grid-template-columns: 1fr;
-    }
-
+.media-card h3 {
+    color: #222222;
+    margin-bottom: 10px;
 }
 
+.media-card p {
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+.media-card video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.media-card audio {
+    width: 100%;
+}
