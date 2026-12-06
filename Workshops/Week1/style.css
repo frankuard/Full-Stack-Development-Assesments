@@ -419,3 +419,55 @@ aside {
     color: #666666;
     margin-bottom: 25px;
 }
+
+
+
+footer {
+    background-color: #222222;
+    color: white;
+    padding: 50px 8% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.footer-content h2 {
+    margin-bottom: 10px;
+}
+
+.footer-content h3 {
+    color: #888888;
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    color: #cccccc;
+}
+
+.footer-content li {
+    margin-bottom: 10px;
+}
+
+.footer-content a {
+    color: #cccccc;
+}
+
+.footer-content a:hover {
+    color: #888888;
+}
+
+.footer-bottom {
+    border-top: 1px solid #555555;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #cccccc;
+    font-size: 13px;
+}
