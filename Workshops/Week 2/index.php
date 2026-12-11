@@ -56,6 +56,10 @@
 
     $courseSummaries = array_map(fn($course) => $course["title"]. " (" . $course["category"]["Length"].")",$featuredCourses);
 
+    $totalWeeks = array_reduce(
+        $featuredCourses,
+        fn($total, $course) => $total + (int) $course["category"]["Length"], 0
+    );
 
     $subjects = [
         [
@@ -227,6 +231,11 @@
 
             </div>
 
+            <div class="section-title">
+                <h2>Total Study Time</h2>
+
+                <p> Total study time: <?= $totalWeeks ?> weeks</p>
+            </div>
             <ul> 
                 <?php foreach ($courseSummaries as $summary):?>
 
