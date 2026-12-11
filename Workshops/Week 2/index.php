@@ -54,6 +54,9 @@
     fn($course) => $course["category"]["Level"] === "Beginner");
     
 
+    $courseSummaries = array_map(fn($course) => $course["title"]. " (" . $course["category"]["Length"].")",$featuredCourses);
+
+
     $subjects = [
         [
             "title" => "Mathematics",
@@ -150,6 +153,8 @@
 
         <section class="featured" id="featured">
 
+
+
         <div class="section-title">
             <h2>Beginner Courses</h2>
             <p>Courses suitable for beginners.</p>
@@ -168,7 +173,7 @@
                 <p><?= $course["category"]["Length"] ?></p>
 
             </div>
-            
+
             </article>
 
             <?php endforeach ?>
@@ -215,6 +220,20 @@
 
                 <?php endforeach ?>
             </div>
+
+            <div class="section-title">
+                <h2>Course at a glance</h2>
+                <p>A quick overview of all courses.</p>
+
+            </div>
+
+            <ul> 
+                <?php foreach ($courseSummaries as $summary):?>
+
+                    <li><?= $summary ?></li>
+
+                <?php endforeach ?>
+            </ul>
 
         </section>
 
