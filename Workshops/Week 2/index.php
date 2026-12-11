@@ -49,7 +49,36 @@
     ]
 
     ];
+
+    $beginnerCourses = array_filter($featuredCourses,
+    fn($course) => $course["category"]["Level"] === "Beginner");
+    
+
+    $subjects = [
+        [
+            "title" => "Mathematics",
+            "description" => "Algebra, statistics and problem solving explained in step by step.",
+            "link" => "#featured",
+        ],
+        [
+            "title" => "Science",
+            "description" => "Core ideas in physics, chemistry, and biology with clear examples.",
+            "link" => "#featured",
+        ],
+        [
+            "title" => "English",
+            "description" => "Improve your writing, grammar and reading comprehension",
+            "link" => "#featured",
+        ],
+        [
+            "title" => "Study Skills",
+            "description" => "Build routines for focus, planning and exam preparation.",
+            "link" => "#tips",
+        ]
+    ]
+
 ?>
+
 
     
     <header class="header">
@@ -104,29 +133,15 @@
             <div class="category-grid">
 
         
+            <?php foreach ($subjects as $subject): ?>
                 <article class="category-card">
-                    <h3>Mathematics</h3>
-                    <p>Algebra, statistics and problem solving explained step by step.</p>
-                    <a href="#featured">Open →</a>
+                    <h3><?= $subject["title"] ?></h3>
+                    <p><?= $subject["description"] ?></p>
+                    <a href="<?= $subject["link"] ?>">Open →</a>
+             
                 </article>
 
-                <article class="category-card">
-                    <h3>Science</h3>
-                    <p>Core ideas in physics, chemistry and biology with clear examples.</p>
-                    <a href="#featured">Open →</a>
-                </article>
-
-                <article class="category-card">
-                    <h3>English</h3>
-                    <p>Improve your writing, grammar and reading comprehension.</p>
-                    <a href="#featured">Open →</a>
-                </article>
-
-                <article class="category-card">
-                    <h3>Study Skills</h3>
-                    <p>Build routines for focus, planning and exam preparation.</p>
-                    <a href="#tips">Open →</a>
-                </article>
+               <?php endforeach ?>
 
             </div>
 
@@ -134,6 +149,30 @@
 
 
         <section class="featured" id="featured">
+
+        <div class="section-title">
+            <h2>Beginner Courses</h2>
+            <p>Courses suitable for beginners.</p>
+        </div>
+
+        <div class="resource-grid">
+
+        <?php foreach ($beginnerCourses as $course): ?>
+
+            <article class="resource-card">
+
+            <div class="card-content">
+
+                <h3><?= $course["title"] ?></h3>
+                <p><?= $course["description"] ?></p>
+                <p><?= $course["category"]["Length"] ?></p>
+
+            </div>
+            
+            </article>
+
+            <?php endforeach ?>
+        </div>
 
             <div class="section-title">
                 <h2>Recommended reading</h2>
