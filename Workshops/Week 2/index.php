@@ -103,15 +103,7 @@
 
             <div class="category-grid">
 
-            <?php 
-            foreach ($subject as $sub) { 
-                echo '<article class="category-card">
-                    <h3>'. $sub .'</h3>
-                    <p>Algebra, statistics and problem solving explained step by step.</p>
-                    <a href="#featured">Open →</a>
-                </article>';
-            }
-            ?>
+        
                 <article class="category-card">
                     <h3>Mathematics</h3>
                     <p>Algebra, statistics and problem solving explained step by step.</p>
@@ -150,71 +142,39 @@
 
             <div class="resource-grid">
 
-                <article class="resource-card">
+                <?php foreach ($featuredCourses as $course): ?>
 
-                    <figure>
-                        <img src="https://cdn.pixabay.com/photo/2022/01/19/19/12/mathematics-6950767_1280.jpg" alt="Notebook with maths equations and a calculator">
-                    </figure>
+                    <article class="resource-card">
+                  <figure> 
+                    <img src="<?= $course["image"] ?>" 
+                         alt="<?= $course["alt"] ?>">
+                  </figure> 
 
-                    <div class="card-content">
-                        <p class="category-label">MATHEMATICS</p>
-                        <h3>Practise Maths</h3>
+                  <div class="card-content">
 
-                        <p>Short lessons and exercises that build confidence.</p>
+                  <p class="category-label">
+                    <?= strtoupper($course["category"]["Name"])  ?>
+                  </p>
 
-                        <a href="https://www.khanacademy.org/math"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Visit resource →
-                        </a>
-                    </div>
+                  <h3> <?= $course["title"] ?> </h3>
 
-                </article>
+                  <p>
+                    <?= $course["description"]  ?>
+                  </p>
 
+                  <p>
+                    Level: <?= $course["category"]["Level"] ?>
+                  </p>
 
-                <article class="resource-card">
+                  <p>
+                    Length: <?= $course["category"]["Length"] ?>
+                  </p>
 
-                    <figure>
-                        <img src="https://www.boracity.com/img/1920/50/r2/images/family-thumbnails/1793973255140-laboratory-bench-with-reagent-shelf.png.webp" alt="Laboratory glassware on a bench">
-                    </figure>
-
-                    <div class="card-content">
-                        <p class="category-label">SCIENCE</p>
-                        <h3>Explore Science</h3>
-
-                        <p>Clear explanations of how the world works.</p>
-
-                        <a href="https://www.khanacademy.org/science"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Visit resource →
-                        </a>
-                    </div>
+                  </div>
 
                 </article>
 
-
-                <article class="resource-card">
-
-                    <figure>
-                        <img src="https://images.unsplash.com/photo-1761322572550-967ea8c0bfd9?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Open book and pen on a table">
-                    </figure>
-
-                    <div class="card-content">
-                        <p class="category-label">ENGLISH</p>
-                        <h3>Write Better</h3>
-
-                        <p>Guides for clear, confident writing.</p>
-
-                        <a href="https://owl.purdue.edu/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Visit resource →
-                        </a>
-                    </div>
-
-                </article>
-
+                <?php endforeach ?>
             </div>
 
         </section>
