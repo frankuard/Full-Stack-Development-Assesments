@@ -1,3 +1,6 @@
+<?php 
+require_once 'functions.php'
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -47,19 +50,14 @@
             "Length" => "8 weeks"
         ]
     ]
-
     ];
 
-    $beginnerCourses = array_filter($featuredCourses,
-    fn($course) => $course["category"]["Level"] === "Beginner");
-    
+  $beginnerCourses = getCourseByLevel($featuredCourses, "Beginner");
 
-    $courseSummaries = array_map(fn($course) => $course["title"]. " (" . $course["category"]["Length"].")",$featuredCourses);
+  $courseSummaries = getCourseSummaries($featuredCourses);
 
-    $totalWeeks = array_reduce(
-        $featuredCourses,
-        fn($total, $course) => $total + (int) $course["category"]["Length"], 0
-    );
+  $totalWeeks = getTotalWeeks($featuredCourses);
+
 
     $subjects = [
         [
@@ -84,6 +82,7 @@
         ]
     ]
 
+    
 ?>
 
 
